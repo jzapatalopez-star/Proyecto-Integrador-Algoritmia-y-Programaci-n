@@ -89,4 +89,13 @@ SIPA fue conceptualizado para resolver la ineficiencia operativa generada por el
 ### Presupuesto del proyecto
 <img width="1171" height="312" alt="PresupuestoproyectoSIPAcorregido" src="https://github.com/user-attachments/assets/031c096a-d57a-4e50-82f5-b88298b7d972" />
 
+## 8.Plan de Versionado 
+
+Permitirá controlar los avances del sistema durante las 13 semanas de desarrollo, se generará una nueva versión cada vez que se complete una etapa relevante del proyecto, el conteo de días inicia en el día 1 del proyecto y finaliza en el día 91, correspondiente a la entrega final.
+
+<img width="1203" height="368" alt="image" src="https://github.com/user-attachments/assets/1f2ab217-2f92-46ee-9da6-d22d8cc8c9c9" />
+
+Las 13 semanas completas, y la última versión pasa de v0.x a v1.0 representa la primera versión oficialmente terminada y entregable.
+
+
 
